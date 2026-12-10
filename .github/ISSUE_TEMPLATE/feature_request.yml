@@ -15,6 +15,6 @@ body:
     id: idea
     attributes:
       label: What would help?
-      placeholder: "A way to add comments to a panel."
+      placeholder: "A way to blur one window automatically while recording."
     validations:
       required: false
