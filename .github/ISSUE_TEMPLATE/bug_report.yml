@@ -1,0 +1,49 @@
+name: Bug report
+description: Something in DemoMark doesn't work as it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Issues are public: please don't include your email, phone number, receipts or recordings with private details. For private help use https://dilshad.digital/demomark/support.html
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+      placeholder: "I exported a recording with system audio, and the video had no sound."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a project
+        2. Turn on system audio in Export
+        3. Click Export
+    validations:
+      required: false
+  - type: input
+    id: system
+    attributes:
+      label: Mac model and macOS version
+      placeholder: "MacBook Air M3, macOS 26.2"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: DemoMark version
+      description: Shown in DemoMark › About DemoMark.
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or recording
+      description: Drag images or a short video here, if you have them.
+    validations:
+      required: false

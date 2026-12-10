@@ -1,0 +1,20 @@
+name: Feature request
+description: Suggest something that would make DemoMark better for you.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Tell us about the job, not only the button. What gets in your way today?
+      placeholder: "I share boards with my DP and we keep emailing PDFs back and forth."
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      placeholder: "A way to add comments to a panel."
+    validations:
+      required: false
