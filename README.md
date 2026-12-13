@@ -4,9 +4,9 @@ DemoMark is a screen recorder for Mac that makes the video look polished as you 
 
 ## Get help
 
-- **Report a bug:** [open a bug report](https://github.com/DILSHAD55/demomark-support/issues/new?template=bug_report.yml)
-- **Suggest a feature:** [open a feature request](https://github.com/DILSHAD55/demomark-support/issues/new?template=feature_request.yml)
-- **Search first:** someone may have asked already. [See all issues](https://github.com/DILSHAD55/demomark-support/issues?q=is%3Aissue)
+- **Report a bug:** [open a bug report](https://github.com/DilshadDigital/demomark-support/issues/new?template=bug_report.yml)
+- **Suggest a feature:** [open a feature request](https://github.com/DilshadDigital/demomark-support/issues/new?template=feature_request.yml)
+- **Search first:** someone may have asked already. [See all issues](https://github.com/DilshadDigital/demomark-support/issues?q=is%3Aissue)
 - **Private help** (purchases, anything with personal details): use the [support page](https://dilshad.digital/demomark/support.html) or email info@dilshad.digital.
 
 Issues here are public. Don't post your email address, phone number, purchase receipts or recordings with private details. If we need a file from you, we'll ask you to send it privately.
